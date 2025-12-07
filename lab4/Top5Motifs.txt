@@ -1,0 +1,6 @@
+The top 5 motifs are:
+CAAGT: 25 occurrences
+ATTTA: 20 occurrences
+CCAGG: 19 occurrences
+CCAAG: 19 occurrences
+AGTTA: 19 occurrences

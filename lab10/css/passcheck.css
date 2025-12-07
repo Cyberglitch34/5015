@@ -1,0 +1,19 @@
+#result.short {
+    color: red;
+    font-weight: bold;
+  }
+  
+  #result.weak {
+    color: orange;
+    font-weight: bold;
+  }
+  
+  #result.good {
+    color: blue;
+    font-weight: bold;
+  }
+  
+  #result.strong {
+    color: green;
+    font-weight: bold;
+  }

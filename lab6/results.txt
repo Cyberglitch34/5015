@@ -1,0 +1,10 @@
+
+Bubble Sort Entire List: 1.2999 seconds
+
+Bubble Sort Set 1: 0.3142 seconds
+Bubble Sort Set 2: 0.3232 seconds
+Merge Sort Sets  : 0.0010 seconds
+Overall Runtime  : 0.6384 seconds
+
+Are the outputs equal? True
+P factor is 2.04

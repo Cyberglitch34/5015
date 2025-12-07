@@ -1,0 +1,5 @@
+Total DNA Bases: 10000
+Total A: 2476
+Total C: 2550
+Total G: 2486
+Total T: 2488

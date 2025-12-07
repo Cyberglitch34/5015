@@ -1,0 +1,16 @@
+.link {
+    font-size: 24px; 
+    font-weight: bold; 
+    color: blue; 
+    text-decoration: underline; 
+    cursor: pointer; 
+    display: block; 
+    text-align: center;
+    margin: 50px auto;
+    padding: 10px 15px; 
+    width: fit-content; 
+}
+
+.link:hover {
+    color: darkblue; 
+}

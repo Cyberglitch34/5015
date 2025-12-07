@@ -1,0 +1,8 @@
+Script started on 2024-09-09 14:57:14-04:00 [TERM="screen" TTY="/dev/pts/8" COLUMNS="80" LINES="24"]
+Prime numbers up to : 999999
+Number of Primes found: 78498
+Start Time: Mon Sep  9 14:57:14 2024
+End Time: Mon Sep  9 15:21:48 2024
+Difference Time: 1474.14 seconds
+
+Script done on 2024-09-09 15:21:48-04:00 [COMMAND_EXIT_CODE="0"]
